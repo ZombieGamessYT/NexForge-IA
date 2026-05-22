@@ -1,0 +1,67 @@
+NEXORA LABS PROPRIETARY LICENSE
+Version 1.0 — 2026
+
+Copyright (c) 2026 Nexora Labs LLC
+All Rights Reserved.
+
+DEFINITIONS
+"Software" refers to NexForge IA and all associated source code, documentation,
+assets, and materials included in this repository.
+"Company" refers to Nexora Labs LLC.
+"Licensee" refers to the individual or entity granted permission to use the Software.
+
+GRANT OF LICENSE
+Nexora Labs LLC grants the Licensee a limited, non-exclusive, non-transferable,
+revocable license to use this Software strictly under the following conditions:
+
+PERMITTED USES
+- Personal, internal, and non-commercial use of the Software.
+- Modification of the Software for personal or internal use only.
+- Distribution of modified versions only with explicit written permission from Nexora Labs LLC.
+
+RESTRICTIONS
+- The Licensee may NOT sell, sublicense, rent, lease, or commercially distribute
+  the Software or any derivative works without prior written consent from Nexora Labs LLC.
+- The Licensee may NOT remove or alter any proprietary notices, branding, or
+  copyright statements embedded in the Software.
+- The Licensee may NOT reverse engineer, decompile, or disassemble any compiled
+  components of the Software beyond what is permitted by applicable law.
+- The Licensee may NOT use the Nexora Labs or NexForge IA name, logo, or brand
+  in any way that implies endorsement without written approval.
+
+INTELLECTUAL PROPERTY
+All intellectual property rights in and to the Software, including but not limited
+to patents, copyrights, trademarks, and trade secrets, are and shall remain the
+exclusive property of Nexora Labs LLC.
+
+CONTRIBUTIONS
+Any contributions submitted to this project by third parties are subject to the
+Contributor License Agreement (CLA) of Nexora Labs LLC. By submitting a
+contribution, the contributor grants Nexora Labs LLC a perpetual, worldwide,
+royalty-free license to use, reproduce, modify, and distribute the contribution.
+
+DISCLAIMER OF WARRANTIES
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
+NEXORA LABS LLC SPECIFICALLY DISCLAIMS ALL WARRANTIES INCLUDING WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+
+LIMITATION OF LIABILITY
+IN NO EVENT SHALL NEXORA LABS LLC BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL,
+EXEMPLARY, OR CONSEQUENTIAL DAMAGES ARISING OUT OF OR RELATED TO THE USE OR
+INABILITY TO USE THE SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+GOVERNING LAW
+This License shall be governed by and construed in accordance with the laws of
+the applicable jurisdiction where Nexora Labs LLC operates, without regard to
+conflict of law principles.
+
+TERMINATION
+This license is effective until terminated. Nexora Labs LLC may terminate this
+license at any time if the Licensee fails to comply with any term of this License.
+Upon termination, the Licensee must destroy all copies of the Software.
+
+CONTACT
+For licensing inquiries, commercial use, or permissions:
+Nexora Labs LLC
+Email: legal@nexoralabs.dev
+Web:   https://nexoralabs.dev
